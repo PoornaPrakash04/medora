@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Medora - Medicine Availability Finder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header>
+    <h1>💊 Medora</h1>
+    <p>Find medicines near you in real-time</p>
+  </header>
+
+  <section class="search-box">
+    <input type="text" id="medicineInput" placeholder="Enter medicine name..." />
+    <button id="searchBtn">Search</button>
+  </section>
+
+  <section class="location-box">
+    <button id="getLocationBtn">📍 Get My Location</button>
+    <p id="locationText">Location: Not detected</p>
+  </section>
+
+  <section class="results">
+    <h2>Available Pharmacies</h2>
+    <div id="resultsList"></div>
+  </section>
+
+  <section class="alternative">
+    <h2>AI Alternative Suggestions</h2>
+    <div id="altBox">Search a medicine to get alternatives...</div>
+  </section>
+
+  <footer>
+    <p>Medora © 2026 | Real-time Pharmacy Finder</p>
+  </footer>
+
+  <!-- Firebase SDK -->
+  <script type="module" src="app.js"></script>
+</body>
+</html>

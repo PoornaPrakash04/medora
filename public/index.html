@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <title>Medora - Medicine Finder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<!-- 🔹 NAVBAR -->
+<nav class="navbar">
+  <div class="nav-left">
+  </div>
+  
+  <div class="nav-right">
+    <a href="login.html">Login</a>
+    <a href="signup.html" class="btn">Sign Up</a>
+    <a href="profile.html">👤 Profile</a>
+    <a href="cart.html">🛒 Cart</a>
+  </div>
+</nav>
+
+<header>
+    <h1>Medora</h1>
+  <h3>Find medicines near you</h3>
+</header>
+
+<section class="search-box">
+  <input type="text" id="medicineInput" placeholder="Enter medicine name..." />
+  <button id="searchBtn">Search</button>
+</section>
+
+<section class="location-box">
+  <button id="getLocationBtn">📍 Get My Location</button>
+  <p id="locationText">Location: Not detected</p>
+</section>
+
+<section class="results">
+  <h2>Nearby Pharmacies</h2>
+  <div id="resultsList"></div>
+</section>
+
+<section class="alternative">
+  <h2>AI Alternative Suggestions</h2>
+  <div id="altBox">Search a medicine to get alternatives...</div>
+</section>
+
+<script type="module" src="app.js"></script>
+<script type="module">
+  import { auth } from "./firebase.js";
+  import { onAuthStateChanged } from 
+  "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+
+  const navAuth = document.getElementById("navAuth");
+  const navProfile = document.getElementById("navProfile");
+
+  onAuthStateChanged(auth, user => {
+    if (user) {
+      navAuth.style.display = "none";
+      navProfile.style.display = "flex";
+    } else {
+      navAuth.style.display = "flex";
+      navProfile.style.display = "none";
+    }
+  });
+</script>
+
+</body>
+</html>

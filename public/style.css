@@ -1,0 +1,301 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f5f7fb;
+  color: #222;
+}
+
+header {
+  text-align: center;
+  padding: 10px;
+  background: #1565c0;
+  color: white;
+}
+
+.search-box, .location-box {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px;
+}
+
+input {
+  padding: 10px;
+  width: 250px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 320px;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  background: #1565c0;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0d47a1;
+}
+
+.results, .alternative {
+  margin: 20px auto;
+  padding: 15px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0px 0px 8px rgba(0,0,0,0.1);
+  width: 95%;
+}
+
+.pharmacy-card {
+  border-left: 6px solid #1e88e5;
+  padding: 18px;
+  border-radius: 14px;
+  margin-bottom: 15px;
+}
+
+
+.pharmacy-card h3 {
+  margin: 0;
+  color: #1565c0;
+}
+
+.pharmacy-card button {
+  margin-top: 8px;
+  width: 100%;
+}
+
+#altBox {
+  padding: 10px;
+  background: #e3f2fd;
+  border-radius: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #1565c0;
+  color: white;
+  margin-top: 20px;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: #1565c0;
+  color: white;
+  align-items: center;
+}
+
+.logo {
+  height: 40px;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-right a {
+  color: white;
+  margin-left: 15px;
+  text-decoration: none;
+}
+
+.nav-right .btn {
+  background: white;
+  color: #1565c0;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
+.cart-btn {
+  font-size: 18px;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: #1565c0;
+  color: white;
+}
+
+.confirm-btn {
+  display: block;
+  margin: 20px auto;
+  padding: 12px 20px;
+  font-size: 16px;
+}
+.pharmacy-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 15px 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.address {
+  color: #555;
+  margin: 5px 0;
+}
+
+.medicine {
+  margin: 8px 0;
+}
+
+.distance {
+  color: #1565c0;
+  font-weight: bold;
+}
+
+.cartBtn {
+  width: 100%;
+  margin-top: 10px;
+  background: #1565c0;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+}
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f4f6fb;
+}
+
+.auth-card {
+  width: 360px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+  width: 90%;
+  max-width: 360px;
+}
+
+.auth-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.auth-card button {
+  width: 100%;
+  padding: 12px;
+  background: #1565c0;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.auth-card p {
+  text-align: center;
+  margin-top: 12px;
+}
+
+.auth-card a {
+  color: #1565c0;
+  cursor: pointer;
+  text-decoration: none;
+}
+.auth-card p {
+  font-size: 15px;
+  margin: 8px 0;
+}
+.card {
+  background: white;
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: 0 12px 25px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+}
+.btn-primary {
+  background: linear-gradient(135deg, #1e88e5, #1565c0);
+  color: white;
+  border-radius: 10px;
+  padding: 10px 18px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-primary:hover {
+  transform: scale(1.05);
+}
+.btn-outline {
+  border: 2px solid #1e88e5;
+  color: #1e88e5;
+  border-radius: 10px;
+  padding: 8px 16px;
+}
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+h1 { font-size: 42px; }
+h2 { font-size: 26px; }
+p  { color: #555; }
+input:focus {
+  outline: none;
+  border-color: #1e88e5;
+  box-shadow: 0 0 0 3px rgba(30,136,229,0.2);
+}
+button:active {
+  transform: scale(0.97);
+}
+@media (max-width: 768px) {
+  h1 { font-size: 30px; }
+  .navbar { flex-direction: column; }
+  .search-box { flex-direction: column; }
+}
+@media (max-width: 768px) {
+  .nav-right {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
+}
+@media (max-width: 768px) {
+  .pharmacy-card {
+    padding: 16px;
+  }
+
+  .card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+}
+@media (max-width: 768px) {
+  h2 { font-size: 20px; }
+  p  { font-size: 14px; }
+  button { font-size: 15px; }
+}
+

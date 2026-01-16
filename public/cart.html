@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Medora Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-left">
+    <span class="brand">Medora</span>
+  </div>
+  <div class="nav-right">
+    <a href="index.html">Home</a>
+  </div>
+</nav>
+
+<h2 style="text-align:center">Your Cart</h2>
+<div id="cartItems"></div>
+
+<button id="confirmBtn" class="confirm-btn">Confirm Booking</button>
+
+<script type="module" src="cart.js"></script>
+<script type="module">
+  import { auth } from "./firebase.js";
+  import { onAuthStateChanged } from 
+  "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+
+  const navAuth = document.getElementById("navAuth");
+  const navProfile = document.getElementById("navProfile");
+
+  onAuthStateChanged(auth, user => {
+    if (user) {
+      navAuth.style.display = "none";
+      navProfile.style.display = "flex";
+    } else {
+      navAuth.style.display = "flex";
+      navProfile.style.display = "none";
+    }
+  });
+</script>
+
+</body>
+</html>
